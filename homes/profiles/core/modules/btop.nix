@@ -1,4 +1,4 @@
-{ pkgs, palette, ... }:
+{ pkgs, config, ... }:
 #   main_bg / inactive_fg -> bg_primary   (dark and "muted" background)
 #   main_fg / title / graph_text -> fg_primary
 #   hi_fg (shortcuts) -> orange_primary
@@ -12,7 +12,9 @@
 #   download -> green_forest -> cyan_primary -> green_medium
 #   upload -> red_bright -> yellow_primary -> green_medium
 #   process -> green_medium -> red_bright -> red_primary
-{
+let
+  palette = config.ryu.palette;
+in{
   programs.btop = {
     enable = true;
 

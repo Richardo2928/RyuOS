@@ -54,6 +54,7 @@
       laptop = mkHost "laptop";
       #rdebian = mkHost "rdebian";
       kokeVM = mkHost "kokeVM";
+      mainpc = mkHost "mainpc";
     };
 
     homeConfigurations.rDebian = home-manager.lib.homeManagerConfiguration {

@@ -59,11 +59,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1789540764,
-        "narHash": "sha256-IfkLWs8bFpoM0VsyJi6gQ9Xch7VWxB9ynrexRB/gzPc=",
+        "lastModified": 1797045884,
+        "narHash": "sha256-3IIQ7SAs/ZS3DJm/LUpJ+czvZszdh33YPXUwQnrq6D0=",
         "owner": "Richardo2928",
         "repo": "opera-flake",
-        "rev": "a8eb0e53fcdb05c77608939090ba4503fc6209ea",
+        "rev": "70b7336991b4193bae0abcc3a9f406e33f7b07ae",
         "type": "github"
       },
       "original": {

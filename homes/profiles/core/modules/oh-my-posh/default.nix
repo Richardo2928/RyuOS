@@ -1,5 +1,7 @@
-{ pkgs, palette, ... }:
-{
+{ pkgs, config, ... }:
+let
+  palette = config.ryu.palette;
+in{
   
   programs.oh-my-posh = {
     enable = true;

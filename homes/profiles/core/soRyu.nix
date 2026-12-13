@@ -10,6 +10,7 @@
 
   # Modules
   imports = [
+    ./modules/palette
     ./modules/nvim
     ./modules/btop.nix
     ./modules/oh-my-posh
